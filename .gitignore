@@ -1,0 +1,10 @@
+build/
+.venv/
+CMakeUserPresets.json
+*.exe
+*.o
+*.obj
+tests/__pycache__/*
+__pycache__/
+**/__pycache__/
+*.py[cod]
